@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Basic page setup -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Page title and linked CSS -->
+  <title>Maze Escape</title>
+  <link rel="stylesheet" href="mazeGame.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Header and Navigation Bar -->
+  <header>
+    <nav>
+      <div class="left">Maze Escape</div>
+      <div class="right">
+        <ul>
+          <!-- Link back to Game Emulator home page -->
+          <li><a href="index.html">Back to Home</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Decorative horizontal line -->
+  <hr style="border: 0; background-color: rgb(219, 132, 244); height: 1.2px;" />
+
+  <!-- Main game content -->
+  <main>
+    <div class="maze-container">
+      <div id="maze-board">
+
+        <!-- Player and Goal setup -->
+        <div id="player"></div>
+        <div id="goal"></div>
+
+        <!-- Outer walls (locked boundaries) -->
+        <div class="wall" style="top: 0; left: 0; width: 400px; height: 20px;"></div>
+        <div class="wall" style="top: 0; left: 0; width: 20px; height: 400px;"></div>
+        <div class="wall" style="top: 0; right: 0; width: 20px; height: 400px;"></div>
+        <div class="wall" style="bottom: 0; left: 0; width: 400px; height: 20px;"></div>
+
+        <!-- Maze walls creating a playable path from top-left to bottom-right -->
+
+        <!-- First vertical corridor -->
+        <div class="wall" style="top: 20px; left: 60px; width: 20px; height: 100px;"></div>
+        <div class="wall" style="top: 20px; left: 100px; width: 20px; height: 60px;"></div>
+        <div class="wall" style="top: 20px; left: 140px; width: 80px; height: 20px;"></div>
+
+        <!-- First zigzag -->
+        <div class="wall" style="top: 80px; left: 100px; width: 60px; height: 20px;"></div>
+        <div class="wall" style="top: 100px; left: 140px; width: 20px; height: 60px;"></div>
+
+        <!-- Center trap area -->
+        <div class="wall" style="top: 120px; left: 60px; width: 80px; height: 20px;"></div>
+        <div class="wall" style="top: 140px; left: 60px; width: 20px; height: 60px;"></div>
+        <div class="wall" style="top: 180px; left: 60px; width: 120px; height: 20px;"></div>
+
+        <!-- Right side turn -->
+        <div class="wall" style="top: 80px; left: 220px; width: 20px; height: 180px;"></div>
+        <div class="wall" style="top: 260px; left: 140px; width: 100px; height: 20px;"></div>
+        <div class="wall" style="top: 280px; left: 140px; width: 20px; height: 60px;"></div>
+
+        <!-- Final horizontal corridor -->
+        <div class="wall" style="top: 320px; left: 80px; width: 100px; height: 20px;"></div>
+        <div class="wall" style="top: 320px; left: 80px; width: 20px; height: 60px;"></div>
+        <div class="wall" style="top: 360px; left: 80px; width: 280px; height: 20px;"></div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Decorative horizontal line -->
+  <hr style="border: 0; background-color: rgb(219, 132, 244); height: 1.2px;" />
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer">
+      Copyright &copy; gameemulator.com | All Rights Reserved
+    </div>
+  </footer>
+
+  <!-- JavaScript controlling Maze Escape logic -->
+  <script src="mazeGame.js"></script>
+</body>
+
+</html>

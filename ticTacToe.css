@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(36, 35, 35);
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navigation bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    background-color: rgb(24, 24, 24);
+    padding: 0 50px;
+}
+
+nav .left {
+    color: white;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+nav .right ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav .right ul li a {
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+nav .right ul li a:hover {
+    color: rgb(219, 132, 244);
+    font-size: 1.2rem;
+    text-decoration: underline;
+}
+
+/* Game layout */
+.gameContainer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.container {
+    display: grid;
+    grid-template-rows: repeat(3, 10vw);
+    grid-template-columns: repeat(3, 10vw);
+    position: relative;
+}
+
+.box {
+    border: 2px solid white;
+    font-size: 8vw;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease;
+}
+
+.box:hover {
+    background-color: rgb(219, 132, 244);
+}
+
+.br-0 { border-right: 0; }
+.bl-0 { border-left: 0; }
+.bt-0 { border-top: 0; }
+.bb-0 { border-bottom: 0; }
+
+/* Game Info */
+.gameInfo {
+    color: white;
+    padding: 0 34px;
+    font-family: 'Roboto', sans-serif;
+    margin-top: 20px;
+}
+
+.gameInfo h1 {
+    font-size: 2.5rem;
+}
+
+.info {
+    font-size: 22px;
+}
+
+#reset {
+    margin: 0 23px;
+    padding: 5px 18px;
+    background: #f3e7f9;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+}
+
+.imgbox img {
+    width: 0;
+    transition: width 1s ease-in-out;
+}
+
+/* Win line */
+.line {
+    height: 3px;
+    width: 0;
+    position: absolute;
+    background-color: #911d91;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(22, 22, 22);
+    padding: 20px 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-size: 1rem;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Responsive */
+@media screen and (max-width: 950px) {
+    .gameInfo {
+        margin-top: 34px;
+    }
+
+    .gameInfo h1 {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        grid-template-rows: repeat(3, 20vw);
+        grid-template-columns: repeat(3, 20vw);
+    }
+}

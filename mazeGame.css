@@ -1,0 +1,116 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  background-color: rgb(36, 35, 35);
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  color: white;
+}
+
+/* Make main content grow to fill space */
+main {
+  flex: 1;
+}
+
+/* Navigation Bar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 90px;
+  background-color: rgb(24, 24, 24);
+  padding: 0 50px;
+}
+
+nav .left {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+nav .right ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav .right ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+/* Link hover effect */
+nav .right ul li a:hover {
+  color: rgb(219, 132, 244);
+  text-decoration: underline;
+  font-size: 1.2rem;
+}
+
+/* Maze container styles */
+.maze-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Maze board styles */
+#maze-board {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(rgb(186, 186, 186), rgb(255, 255, 255));
+  border: 2px solid black;
+}
+
+/* Player block (movable square) */
+#player {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: rgb(219, 132, 244);
+  top: 20px;
+  left: 20px;
+  border-radius: 4px;
+}
+
+/* Goal area (finish square) */
+#goal {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: lightgreen;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 4px;
+}
+
+/* Wall styles */
+.wall {
+  position: absolute;
+  background-color: black;
+}
+
+/* Footer styles */
+footer {
+  background-color: rgb(22, 22, 22);
+  padding: 20px 0;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  color: white;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page title and linked CSS -->
+    <title>Game Emulator</title>
+    <link rel="stylesheet" href="gameEmulator.css">
+</head>
+
+<body>
+    <!-- Header and Navigation Bar -->
+    <header>
+        <nav>
+            <div class="left" style="color: white;">Game Emulator</div>
+            <div class="right">
+                <ul>
+                    <!-- Navigation links to individual games -->
+                    <li><a href="blockGame/blockGame.html">Block Connect</a></li>
+                    <li><a href="maze/mazeGame.html">Maze Game</a></li>
+                    <li><a href="ticTacToe/ticTacToe.html">Tic Tac Toe</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Decorative horizontal line -->
+    <hr style="border: 0; background-color: rgb(219, 132, 244); height: 1.2px;">
+
+    <!-- Main content section -->
+    <main>
+        <section class="firstSection"> 
+            <div class="leftSection">
+                <!-- Intro text with typing effect -->
+                Welcome to <span class="purple">Game Emulator</span> try out different games like
+                <span id="element"></span>
+             </div>
+
+            <div class="rightSection">
+                <!-- Logo linking to a fun video -->
+                <a href="Pikachu used twerk.mp4">
+                    <img src="Game Emulator Logo Design.png" alt="Game Emulator Logo">
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Decorative horizontal line -->
+    <hr style="border: 0; background-color: rgb(219, 132, 244); height: 1.2px;">
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer">
+            Copyright &copy; gameemulator.com | All Rights Reserved
+        </div>
+    </footer>
+
+    <!-- Typed.js library for animated typing effect -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        // Typing effect on the home page
+        var typed = new Typed('#element', {
+            strings: ["Block Connect.", "Maze Game.", "Tic Tac Toe."],
+            typeSpeed: 50,
+            backSpeed: 30,
+            loop: true
+        });
+    </script>
+</body>
+
+</html>
+

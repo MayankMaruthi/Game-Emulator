@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Basic page setup -->
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Page title and linked CSS -->
+  <title>Block Connect</title>
+  <link rel="stylesheet" href="blockGame.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Header and Navigation Bar -->
+  <header>
+    <nav>
+      <div class="left">Block Connect</div>
+      <div class="right">
+        <ul>
+          <!-- Link back to Game Emulator home page -->
+          <li><a href="index.html">Back to Home</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Decorative horizontal line -->
+  <hr style="border: 0; background-color: rgb(219, 132, 244); height: 1.2px;" />
+
+  <!-- Score display section -->
+  <div class="scoreContainer">
+    <div id="scoreBox">Score: 0</div>
+    <div id="hiscoreBox">High Score: 0</div>
+  </div>
+
+  <!-- Main game area -->
+  <main>
+    <div class="body">
+      <!-- The game board where blocks will appear -->
+      <div id="board"></div>
+    </div>
+  </main>
+
+  <!-- Decorative horizontal line -->
+  <hr style="border: 0; background-color: rgb(219, 132, 244); height: 1.2px;" />
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer">
+      Copyright &copy; gameemulator.com | All Rights Reserved
+    </div>
+  </footer>
+
+  <!-- JavaScript controlling Block Connect game logic -->
+  <script src="blockGame.js"></script>
+</body>
+
+</html>
+

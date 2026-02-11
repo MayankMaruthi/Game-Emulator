@@ -1,0 +1,104 @@
+/* Reset and base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(36, 35, 35);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navigation bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    background-color: rgb(24, 24, 24);
+    padding: 0 50px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: rgb(219, 132, 244);
+    font-size: 1.2rem;
+    text-decoration: underline;
+}
+
+.left {
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+/* Main content section */
+main {
+    flex: 1;
+}
+
+.firstSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    flex-wrap: wrap;
+}
+
+.leftSection {
+    width: 50%;
+    font-size: 2.5rem;
+}
+
+.rightSection {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.rightSection img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 50px;
+}
+
+/* Typography highlight */
+.purple {
+    color: rgb(219, 132, 244);
+}
+
+#element {
+    color: rgb(219, 132, 244);
+}
+
+/* Footer */
+footer {
+    background-color: rgb(22, 22, 22);
+    padding: 20px 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    padding: 20px;
+}

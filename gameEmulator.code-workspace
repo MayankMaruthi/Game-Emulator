@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "gameEmulator"
+		},
+		{
+			"path": "ticTacToe"
+		},
+		{
+			"path": "blockGame"
+		},
+		{
+			"path": "maze"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "blockGame"
+	}
+}

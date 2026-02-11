@@ -1,0 +1,135 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+    background-color: rgb(36, 35, 35);
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: white;
+}
+
+/* Allow main content to stretch */
+main {
+    flex: 1;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    background-color: rgb(24, 24, 24);
+    padding: 0 50px;
+}
+
+nav .left {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: white;
+}
+
+nav .right ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav .right ul li a {
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+nav .right ul li a:hover {
+    color: rgb(219, 132, 244);
+    font-size: 1.2rem;
+    text-decoration: underline;
+}
+
+/* Score display section */
+.scoreContainer {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 15px 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+#scoreBox,
+#hiscoreBox {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Game board and background */
+.body {
+    background-color: rgb(36, 35, 35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Game grid board */
+#board {
+    background: linear-gradient(rgb(186, 186, 186), rgb(255, 255, 255));
+    width: 70vmin;
+    height: 70vmin;
+    max-width: 400px;
+    max-height: 400px;
+    border: 2px solid black;
+    display: grid;
+    grid-template-rows: repeat(18, 1fr);
+    grid-template-columns: repeat(18, 1fr);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Player's head block */
+.head {
+    background: linear-gradient(rgb(59, 58, 58), rgb(0, 0, 0));
+    border: 2px solid black;
+    transform: scale(1.02);
+    border-radius: 9px;
+}
+
+/* Regular block */
+.block {
+    background-color: rgb(219, 132, 244);
+    border: 0.25vmin solid black;
+    border-radius: 12px;
+}
+
+/* Food block */
+.food {
+    background: linear-gradient(rgb(245, 224, 244), rgb(234, 206, 234));
+    border: 0.25vmin solid black;
+    border-radius: 8px;
+}
+
+/* Footer styles */
+footer {
+    background-color: rgb(22, 22, 22);
+    padding: 20px 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
